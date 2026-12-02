@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guardianes del Santuario | Portafolio</title>
+<meta name="description" content="Portafolio del videojuego de aventura y acción 3D Guardianes del Santuario: mecánicas, guardianes, enemigos, niveles, proceso de desarrollo y equipo.">
+<meta name="theme-color" content="#0b1118">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Cinzel:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="nav" id="top">
+  <div class="nav-in">
+    <a class="brand" href="#inicio"><img src="assets/icon.webp" width="36" height="36" alt=""><span>Guardianes del Santuario <em>Portafolio</em></span></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Menú</span><i></i><i></i><i></i></button>
+    <nav aria-label="Principal">
+      <ul id="menu" class="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#videojuego">El videojuego</a></li>
+        <li><a href="#galeria">Galería y proceso</a></li>
+        <li><a href="#mapa">Mapa mental UX/UI</a></li>
+        <li><a href="#equipo">Equipo y referencias</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- ================= INICIO ================= -->
+<section id="inicio" class="hero">
+  <div class="runes" aria-hidden="true">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ ᚷ ᚹ ᚺ ᚾ ᛁ ᛃ ᛇ ᛈ ᛉ ᛊ ᛏ ᛒ ᛖ ᛗ ᛚ ᛜ ᛞ ᛟ ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ ᚷ ᚹ</div>
+  <div class="wrap">
+    <h1 class="logo"><img src="assets/logo.webp" width="760" height="428" alt="Guardianes del Santuario"></h1>
+
+    <div class="parchment reveal">
+      <p><span class="drop">G</span>uardianes del Santuario es un videojuego de aventura y acción en 3D para Windows. El jugador elige a uno de doce guardianes, recorre cinco niveles tipo calabozo recuperando reliquias y las entrega en el altar del santuario para restaurarlo.</p>
+      <p>El juego se desarrolló en Unity 6 como proyecto del curso Diseño Interactivo (UNAD, Ingeniería Multimedia). Nació como un prototipo de una sola zona y hoy es un juego completo con menús, combate, progreso guardado y un final con estadísticas.</p>
+    </div>
+
+    <ul class="facts reveal">
+      <li><a href="#guardianes" class="frame"><img src="assets/gameplay/seleccion-guardianes.webp" width="1200" height="675" alt="Pantalla de selección con los doce guardianes"></a><strong>12 guardianes<br>seleccionables</strong></li>
+      <li><a href="#galeria" class="frame"><img src="assets/levels/nivel3.webp" width="1100" height="574" alt="Nivel 3, un laberinto de piedra iluminado en azul"></a><strong>5 niveles y un<br>santuario final</strong></li>
+      <li><a href="#enemigos" class="frame"><img src="assets/enemies/nivel1.webp" width="1100" height="614" alt="Tres enemigos del nivel 1"></a><strong>3 tipos<br>de enemigos</strong></li>
+      <li><a href="#objetos" class="frame frame-dark"><ul class="gems" aria-hidden="true"><li><img src="assets/items/reliquia-violeta.webp" loading="lazy" alt="Reliquia violeta"></li>
+<li><img src="assets/items/reliquia-verde.webp" loading="lazy" alt="Reliquia verde"></li>
+<li><img src="assets/items/reliquia-azul.webp" loading="lazy" alt="Reliquia azul"></li>
+<li><img src="assets/items/reliquia-hielo.webp" loading="lazy" alt="Reliquia hielo"></li>
+<li><img src="assets/items/reliquia-rojo.webp" loading="lazy" alt="Reliquia rojo"></li>
+<li><img src="assets/items/reliquia-ambar.webp" loading="lazy" alt="Reliquia ámbar"></li></ul></a><strong>5 reliquias<br>por nivel</strong></li>
+    </ul>
+
+    <div class="download reveal">
+      <div class="btn-row"><a class="btn-stone" href="https://github.com/dcastlia7-wq/Guardianes-del-Santuario/releases/tag/v1.0" target="_blank" rel="noopener">Descargar demo <span>(Windows)</span></a></div>
+      <p class="scroll">Descarga la carpeta comprimida (.zip), descomprímela completa y abre <b>Guardianes del santuario.exe</b>. Requiere Windows de 64 bits.</p>
+    </div>
+
+    <p class="slogan">Recupera las reliquias. Restaura el santuario.</p>
+
+    <div class="video reveal" id="video">
+      <h2 class="title">Video de presentación del demo</h2>
+      <div class="frame frame-video">
+        <div class="ratio">
+          <iframe src="https://www.youtube-nocookie.com/embed/BtJNSs2RlS0" title="Video de presentación de Guardianes del Santuario (en inglés)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+      <p class="note">Video en inglés con el recorrido del juego. <a href="https://youtu.be/BtJNSs2RlS0" target="_blank" rel="noopener">Verlo en YouTube</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EL VIDEOJUEGO ================= -->
+<section id="videojuego" class="band">
+  <div class="wrap">
+    <h2 class="title big">El videojuego</h2>
+
+    <div class="tabs" data-tabs>
+      <div class="tablist" role="tablist" aria-label="Información del juego">
+        <button type="button" role="tab" id="t-mec" aria-controls="p-mec" aria-selected="true">Mecánicas y controles</button>
+        <button type="button" role="tab" id="t-nar" aria-controls="p-nar" aria-selected="false" tabindex="-1">Narrativa</button>
+        <button type="button" role="tab" id="t-pub" aria-controls="p-pub" aria-selected="false" tabindex="-1">Público objetivo</button>
+      </div>
+
+      <div role="tabpanel" id="p-mec" aria-labelledby="t-mec" class="panel">
+        <p class="lead">El objetivo es simple: en cada nivel recuperar al menos 3 de las 5 reliquias para abrir la salida y, al final, entregarlas en el altar del santuario.</p>
+        <h3 class="sub-title">Controles</h3>
+        <ul class="keys"><li><kbd>W / S</kbd><span>Moverse</span></li>
+<li><kbd>A / D</kbd><span>Girar</span></li>
+<li><kbd>Shift</kbd><span>Correr</span></li>
+<li><kbd>Q / E</kbd><span>Media vuelta</span></li>
+<li><kbd>F</kbd><span>Atacar</span></li>
+<li><kbd>R</kbd><span>Defender</span></li>
+<li><kbd>T</kbd><span>Poción</span></li>
+<li><kbd>I</kbd><span>Interactuar</span></li>
+<li><kbd>Esc</kbd><span>Pausa</span></li></ul>
+        <h3 class="sub-title">Qué se hace en el juego</h3>
+        <ul class="cards">
+          <li><h4>Elegir guardián</h4><p>Se escoge entre 12 guardianes, cada uno con su propio modelo y animaciones.</p></li>
+          <li><h4>Explorar</h4><p>5 niveles tipo calabozo y un santuario final. Cada nivel se desbloquea al completar el anterior y el avance se guarda.</p></li>
+          <li><h4>Recuperar reliquias</h4><p>Hay 5 por nivel y con 3 se abre la salida. Las otras 2 son opcionales.</p></li>
+          <li><h4>Combatir y defenderse</h4><p>Se ataca con 25 puntos de daño por golpe y se bloquea de frente. Los enemigos patrullan, detectan, persiguen y atacan.</p></li>
+          <li><h4>Cuidar la vida</h4><p>100 puntos de vida, protección breve tras cada golpe y pociones que curan 30 (hasta 3 a la vez).</p></li>
+          <li><h4>Reaparecer</h4><p>Si la vida llega a cero, el guardián reaparece en el último punto de control activado.</p></li>
+        </ul>
+      </div>
+
+      <div role="tabpanel" id="p-nar" aria-labelledby="t-nar" class="panel" hidden>
+        <div class="parchment">
+          <h3>Historia del santuario</h3>
+          <p>Un antiguo santuario ha perdido sus reliquias y con ellas su poder. Los guardianes, sus protectores, deben recorrer cinco calabozos, enfrentar a las criaturas que custodian cada lugar y traer las reliquias de vuelta.</p>
+          <p>Solo cuando el altar recibe las reliquias recuperadas, el santuario despierta.</p>
+          <blockquote>«¡El santuario ha sido restaurado! Las reliquias vuelven a su lugar y el altar despierta una vez más. Con el regreso de la luz al santuario, comienza una nueva era de paz para quienes lo protegen.»<cite>Pantalla final del juego</cite></blockquote>
+        </div>
+      </div>
+
+      <div role="tabpanel" id="p-pub" aria-labelledby="t-pub" class="panel" hidden>
+        <div class="parchment">
+          <h3>Para quién es</h3>
+          <p>Jugadores jóvenes y adultos, desde los 12 años, que disfrutan de la aventura y la acción en tercera persona y quieren partidas cortas: cada nivel se completa en pocos minutos.</p>
+          <p>El juego se ejecuta en computadores con Windows y se maneja con teclado. Las indicaciones en pantalla, la barra de vida y los mensajes de objetivo ayudan a quien juega por primera vez.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="title" id="guardianes">Los 12 guardianes</h3>
+    <p class="note center">Toca una carta para ver el nombre del guardián.</p>
+    <ul class="chars" id="chars">
+<li><button type="button" class="char" data-name="Björn Leñador"><img src="assets/chars/bjorn.webp" width="271" height="319" loading="lazy" alt="Carta del guardián Björn Leñador"><span>Björn Leñador</span></button></li>
+<li><button type="button" class="char" data-name="Horseman"><img src="assets/chars/horseman.webp" width="271" height="319" loading="lazy" alt="Carta del guardián Horseman"><span>Horseman</span></button></li>
+<li><button type="button" class="char" data-name="Cedric"><img src="assets/chars/cedric.webp" width="271" height="319" loading="lazy" alt="Carta del guardián Cedric"><span>Cedric</span></button></li>
+<li><button type="button" class="char" data-name="Kaelen Hunter"><img src="assets/chars/kaelen.webp" width="271" height="319" loading="lazy" alt="Carta del guardián Kaelen Hunter"><span>Kaelen Hunter</span></button></li>
+<li><button type="button" class="char" data-name="Sir Kenneth"><img src="assets/chars/kenneth.webp" width="271" height="319" loading="lazy" alt="Carta del guardián Sir Kenneth"><span>Sir Kenneth</span></button></li>
+<li><button type="button" class="char" data-name="Tariq"><img src="assets/chars/tariq.webp" width="271" height="319" loading="lazy" alt="Carta del guardián Tariq"><span>Tariq</span></button></li>
+<li><button type="button" class="char" data-name="Lyra Elven"><img src="assets/chars/lyra.webp" width="271" height="319" loading="lazy" alt="Carta del guardián Lyra Elven"><span>Lyra Elven</span></button></li>
+<li><button type="button" class="char" data-name="Maya West"><img src="assets/chars/maya.webp" width="271" height="319" loading="lazy" alt="Carta del guardián Maya West"><span>Maya West</span></button></li>
+<li><button type="button" class="char" data-name="Sanpaku-Chan"><img src="assets/chars/sanpaku.webp" width="271" height="319" loading="lazy" alt="Carta del guardián Sanpaku-Chan"><span>Sanpaku-Chan</span></button></li>
+<li><button type="button" class="char" data-name="Uni-Chan"><img src="assets/chars/unichan.webp" width="271" height="319" loading="lazy" alt="Carta del guardián Uni-Chan"><span>Uni-Chan</span></button></li>
+<li><button type="button" class="char" data-name="Helena"><img src="assets/chars/helena.webp" width="271" height="319" loading="lazy" alt="Carta del guardián Helena"><span>Helena</span></button></li>
+<li><button type="button" class="char" data-name="Vaspera"><img src="assets/chars/vaspera.webp" width="271" height="319" loading="lazy" alt="Carta del guardián Vaspera"><span>Vaspera</span></button></li>
+    </ul>
+    <p class="chosen" id="chosen" aria-live="polite">Guardián elegido: <b>Horseman</b></p>
+
+    <h3 class="title" id="enemigos">Enemigos por nivel</h3>
+    <div class="tabs enemies" data-tabs>
+      <div class="tablist" role="tablist" aria-label="Nivel">
+<button type="button" role="tab" id="en-tab-nivel1" aria-controls="en-panel" aria-selected="true" data-img="assets/enemies/nivel1.webp" data-alt="Enemigos del nivel 1: guardián, enemigo rápido y enemigo básico" tabindex="0">Nivel 1</button>
+<button type="button" role="tab" id="en-tab-nivel2" aria-controls="en-panel" aria-selected="false" data-img="assets/enemies/nivel2.webp" data-alt="Enemigos del nivel 2: guardián, enemigo rápido y enemigo básico" tabindex="-1">Nivel 2</button>
+<button type="button" role="tab" id="en-tab-nivel3" aria-controls="en-panel" aria-selected="false" data-img="assets/enemies/nivel3.webp" data-alt="Enemigos del nivel 3: guardián, enemigo rápido y enemigo básico" tabindex="-1">Nivel 3</button>
+<button type="button" role="tab" id="en-tab-nivel4" aria-controls="en-panel" aria-selected="false" data-img="assets/enemies/nivel4.webp" data-alt="Enemigos del nivel 4: guardián, enemigo rápido y enemigo básico" tabindex="-1">Nivel 4</button>
+<button type="button" role="tab" id="en-tab-nivel5" aria-controls="en-panel" aria-selected="false" data-img="assets/enemies/nivel5.webp" data-alt="Enemigos del nivel 5: guardián, enemigo rápido y enemigo básico" tabindex="-1">Nivel 5</button>
+<button type="button" role="tab" id="en-tab-santuario" aria-controls="en-panel" aria-selected="false" data-img="assets/enemies/santuario.webp" data-alt="Enemigos del santuario final: guardián, enemigo rápido y enemigo básico" tabindex="-1">Santuario final</button>
+      </div>
+      <div class="panel" id="en-panel" role="tabpanel" aria-labelledby="en-tab-nivel1">
+        <figure class="frame"><img id="en-img" src="assets/enemies/nivel1.webp" width="1100" height="614" alt="Enemigos del nivel 1: guardián, enemigo rápido y enemigo básico"></figure>
+        <div class="tablewrap">
+          <table class="stats">
+            <caption>Estadísticas de los enemigos</caption>
+            <thead><tr><th scope="col">Enemigo</th><th scope="col">Vida (PV)</th><th scope="col">Daño por golpe</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Básico</th><td>50</td><td>10</td></tr>
+              <tr><th scope="row">Rápido</th><td>35</td><td>20</td></tr>
+              <tr><th scope="row">Guardián fuerte</th><td>120</td><td>30</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="title" id="objetos">Reliquias y pociones</h3>
+    <div class="items">
+      <div class="item">
+        <ul class="gems big" aria-hidden="true"><li><img src="assets/items/reliquia-violeta.webp" loading="lazy" alt="Reliquia violeta"></li>
+<li><img src="assets/items/reliquia-verde.webp" loading="lazy" alt="Reliquia verde"></li>
+<li><img src="assets/items/reliquia-azul.webp" loading="lazy" alt="Reliquia azul"></li>
+<li><img src="assets/items/reliquia-hielo.webp" loading="lazy" alt="Reliquia hielo"></li>
+<li><img src="assets/items/reliquia-rojo.webp" loading="lazy" alt="Reliquia rojo"></li>
+<li><img src="assets/items/reliquia-ambar.webp" loading="lazy" alt="Reliquia ámbar"></li></ul>
+        <h4>Reliquias</h4>
+        <p>Cada nivel esconde 5. Con 3 se abre la salida, así que no hace falta encontrarlas todas para avanzar. Al final del juego se entregan en el altar.</p>
+      </div>
+      <div class="item">
+        <img src="assets/items/pocion.webp" width="360" height="473" loading="lazy" alt="Poción verde de curación">
+        <h4>Pociones</h4>
+        <p>Curan 30 puntos de vida. Se pueden llevar hasta 3 y se usan con la tecla T.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALERIA Y PROCESO ================= -->
+<section id="galeria" class="band alt">
+  <div class="wrap">
+    <h2 class="title big">Galería y proceso</h2>
+
+    <h3 class="title">Galería de niveles y gameplay</h3>
+    <div class="filters" role="group" aria-label="Filtrar galería">
+      <button type="button" class="chip" data-filter="todo" aria-pressed="true">Todo</button>
+      <button type="button" class="chip" data-filter="niveles" aria-pressed="false">Niveles</button>
+      <button type="button" class="chip" data-filter="juego" aria-pressed="false">Gameplay</button>
+    </div>
+    <ul class="gallery" id="gallery">
+<li data-cat="niveles"><button type="button" class="shot" data-full="assets/levels/nivel1a.webp" data-cap="Nivel 1: vestíbulo con antorchas y escalera"><img src="assets/levels/nivel1a.webp" loading="lazy" alt="Nivel 1: vestíbulo con antorchas y escalera"><span>Nivel 1: vestíbulo con antorchas y escalera</span></button></li>
+<li data-cat="niveles"><button type="button" class="shot" data-full="assets/levels/nivel1b.webp" data-cap="Nivel 1: pasillo de piedra"><img src="assets/levels/nivel1b.webp" loading="lazy" alt="Nivel 1: pasillo de piedra"><span>Nivel 1: pasillo de piedra</span></button></li>
+<li data-cat="niveles"><button type="button" class="shot" data-full="assets/levels/nivel2.webp" data-cap="Nivel 2: bodega oscura con barriles"><img src="assets/levels/nivel2.webp" loading="lazy" alt="Nivel 2: bodega oscura con barriles"><span>Nivel 2: bodega oscura con barriles</span></button></li>
+<li data-cat="niveles"><button type="button" class="shot" data-full="assets/levels/nivel3.webp" data-cap="Nivel 3: laberinto iluminado en azul"><img src="assets/levels/nivel3.webp" loading="lazy" alt="Nivel 3: laberinto iluminado en azul"><span>Nivel 3: laberinto iluminado en azul</span></button></li>
+<li data-cat="niveles"><button type="button" class="shot" data-full="assets/levels/nivel4.webp" data-cap="Nivel 4: cueva con túneles"><img src="assets/levels/nivel4.webp" loading="lazy" alt="Nivel 4: cueva con túneles"><span>Nivel 4: cueva con túneles</span></button></li>
+<li data-cat="niveles"><button type="button" class="shot" data-full="assets/levels/nivel5.webp" data-cap="Nivel 5: patio de baldosas con luz azul"><img src="assets/levels/nivel5.webp" loading="lazy" alt="Nivel 5: patio de baldosas con luz azul"><span>Nivel 5: patio de baldosas con luz azul</span></button></li>
+<li data-cat="niveles"><button type="button" class="shot" data-full="assets/levels/santuario.webp" data-cap="Santuario final: ruinas con arcos y altar"><img src="assets/levels/santuario.webp" loading="lazy" alt="Santuario final: ruinas con arcos y altar"><span>Santuario final: ruinas con arcos y altar</span></button></li>
+<li data-cat="juego"><button type="button" class="shot" data-full="assets/gameplay/seleccion-guardianes.webp" data-cap="Pantalla de selección de guardianes y controles"><img src="assets/gameplay/seleccion-guardianes.webp" loading="lazy" alt="Pantalla de selección de guardianes y controles"><span>Pantalla de selección de guardianes y controles</span></button></li>
+<li data-cat="juego"><button type="button" class="shot" data-full="assets/gameplay/combate-hud.webp" data-cap="Combate con barra de vida, pociones y aviso de daño"><img src="assets/gameplay/combate-hud.webp" loading="lazy" alt="Combate con barra de vida, pociones y aviso de daño"><span>Combate con barra de vida, pociones y aviso de daño</span></button></li>
+<li data-cat="juego"><button type="button" class="shot" data-full="assets/gameplay/salida-desbloqueada.webp" data-cap="Salida desbloqueada y paso al siguiente nivel"><img src="assets/gameplay/salida-desbloqueada.webp" loading="lazy" alt="Salida desbloqueada y paso al siguiente nivel"><span>Salida desbloqueada y paso al siguiente nivel</span></button></li>
+<li data-cat="juego"><button type="button" class="shot" data-full="assets/gameplay/elige-guardian-helena.webp" data-cap="Elección del guardián Helena"><img src="assets/gameplay/elige-guardian-helena.webp" loading="lazy" alt="Elección del guardián Helena"><span>Elección del guardián Helena</span></button></li>
+<li data-cat="juego"><button type="button" class="shot" data-full="assets/gameplay/santuario-restaurado.webp" data-cap="Pantalla final: ¡El santuario ha sido restaurado!"><img src="assets/gameplay/santuario-restaurado.webp" loading="lazy" alt="Pantalla final: ¡El santuario ha sido restaurado!"><span>Pantalla final: ¡El santuario ha sido restaurado!</span></button></li>
+    </ul>
+
+    <h3 class="title" id="proceso">Del prototipo al juego final</h3>
+    <p class="lead center">El juego pasó de un recorrido lineal con una sola zona (septiembre de 2026) a un juego de cinco niveles con combate, progreso y final (noviembre de 2026).</p>
+    <div class="tablewrap">
+      <table class="compare">
+        <caption class="sr">Comparación entre el prototipo básico y la versión final</caption>
+        <thead><tr><th scope="col">Aspecto</th><th scope="col">Prototipo básico (sep. 2026)</th><th scope="col">Versión final (nov. 2026)</th></tr></thead>
+        <tbody>
+<tr><th scope="row">Alcance y niveles</th><td>Un escenario con el santuario y una zona tras la puerta</td><td>5 niveles tipo calabozo y un santuario final, en escenas independientes</td></tr>
+<tr><th scope="row">Personajes</th><td>Uno, con cámara básica</td><td>12 guardianes con modelos y animaciones propias</td></tr>
+<tr><th scope="row">Movimiento</th><td>W, A, S, D y control de cámara</td><td>Caminar, correr, girar, media vuelta, nadar y pulsar botones, con animaciones</td></tr>
+<tr><th scope="row">Controles</th><td>Tecla E para todo</td><td>Una tecla por acción: F, R, T, I, Q/E y más</td></tr>
+<tr><th scope="row">Enemigos</th><td>Ninguno</td><td>3 tipos con patrullaje, detección, persecución y ataque</td></tr>
+<tr><th scope="row">Combate</th><td>No existía</td><td>Ataque de 25 de daño y bloqueo frontal</td></tr>
+<tr><th scope="row">Salud</th><td>Sin vida ni derrota</td><td>100 PV, breve protección tras un golpe, Game Over y reaparición</td></tr>
+<tr><th scope="row">Objetos</th><td>Una pieza antigua (máximo 1)</td><td>5 reliquias por nivel (3 requeridas) y pociones (+30, máximo 3)</td></tr>
+<tr><th scope="row">Interfaz (HUD)</th><td>Inventario mínimo, objetivo, aviso y mensaje de 3 segundos</td><td>Barra de vida, pociones, reliquias, objetivo y alertas de daño</td></tr>
+<tr><th scope="row">Mecanismos</th><td>Un mecanismo con E abría una puerta</td><td>Salidas por reliquias, puertas automáticas y altar final</td></tr>
+<tr><th scope="row">Puntos de control</th><td>No existían</td><td>Checkpoints con reaparición</td></tr>
+<tr><th scope="row">Progresión</th><td>Lineal y sin guardado</td><td>Niveles que se desbloquean, selector y progreso guardado</td></tr>
+<tr><th scope="row">Menús</th><td>Ninguno</td><td>Principal, historia, selección, niveles, audio y pausa</td></tr>
+<tr><th scope="row">Audio</th><td>Sin sonido ni música</td><td>Música por escena y efectos de sonido</td></tr>
+<tr><th scope="row">Final y ejecución</th><td>Mensaje de santuario restaurado dentro de Unity</td><td>Victoria por nivel, final con estadísticas y ejecutable para Windows</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MAPA MENTAL ================= -->
+<section id="mapa" class="band">
+  <div class="wrap">
+    <h2 class="title big">Mapa mental UX/UI</h2>
+    <p class="lead center">Síntesis del curso <i>Introducción teórica al diseño UX/UI</i> (Fierro &amp; Cañas, s. f.) y de cómo se aplicó en este sitio.</p>
+    <figure class="frame mapfig">
+      <button type="button" class="shot map" data-full="assets/mapa-mental.webp" data-cap="Mapa mental de conceptos UX/UI aplicados al diseño del sitio web de Guardianes del Santuario"><img src="assets/mapa-mental.webp" width="1800" height="1168" loading="lazy" alt="Mapa mental con seis ramas: usabilidad, jerarquía visual, interacción, patrones, experiencia de usuario y proceso y metodologías"></button>
+      <figcaption>Toca el mapa para ampliarlo. Las líneas punteadas numeradas muestran relaciones entre conceptos.</figcaption>
+    </figure>
+    <h3 class="title">Cómo se aplicó en el sitio</h3>
+    <ul class="concepts">
+<li class="concept"><h3>Usabilidad</h3><p class="sub">Eficacia, eficiencia y satisfacción</p><p>El menú tiene cinco opciones con nombres claros, el botón de descarga se ve desde el inicio y cada sección se entiende de un vistazo.</p></li>
+<li class="concept"><h3>Jerarquía visual</h3><p class="sub">Proximidad, tamaño, contraste y espacio</p><p>El logo y la frase de portada dominan el inicio, el dorado se reserva para las acciones y los bloques se separan con aire.</p></li>
+<li class="concept"><h3>Interacción</h3><p class="sub">Botones, retroalimentación y estados</p><p>Los botones cambian al pasar el cursor o enfocarlos, las pestañas muestran cuál está activa y las imágenes se amplían al tocarlas.</p></li>
+<li class="concept"><h3>Patrones</h3><p class="sub">Elementos esenciales de interfaz</p><p>Barra de navegación fija, tarjetas, pestañas, galería con visor y pie de página, repetidos de la misma forma en todo el sitio.</p></li>
+<li class="concept"><h3>Experiencia de usuario</h3><p class="sub">UX y UI se complementan</p><p>El sitio se planificó pensando en quién lo visita: quien evalúa el trabajo, quien quiere jugar y quien quiere conocer al equipo.</p></li>
+<li class="concept"><h3>Proceso y metodologías</h3><p class="sub">Ágil, investigación y wireframes</p><p>Se bocetó la estructura antes de maquetar y se revisó con otras personas, igual que el juego se mejoró por versiones.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= EQUIPO Y REFERENCIAS ================= -->
+<section id="equipo" class="band alt">
+  <div class="wrap">
+    <h2 class="title big">Equipo y referencias</h2>
+    <h3 class="title">Equipo de desarrollo</h3>
+    <ul class="team">
+      <li><span class="avatar" aria-hidden="true">DC</span><h4>Daliana Cruz Ramirez</h4><p>Desarrollo del videojuego en Unity, pruebas y documentación de las tareas del curso.</p></li>
+      <li><span class="avatar" aria-hidden="true">DC</span><h4>Daniela Castro Chaverra</h4><p>Desarrollo del videojuego en Unity, pruebas y documentación de las tareas del curso.</p></li>
+    </ul>
+    <p class="course">Curso Diseño Interactivo (213030) · Grupo 2204 · Tutor: Andrwis Giovanni De Los Rios Lentino<br>Universidad Nacional Abierta y a Distancia (UNAD) · Escuela de Ciencias Básicas, Tecnología e Ingeniería (ECBTI)</p>
+
+    <h3 class="title">Referencias bibliográficas</h3>
+    <ol class="refs">
+<li>Chaves Torres, A. N. (2017). <i>Aprenda a diseñar algoritmos</i>. Sello Editorial UNAD. <a href="https://doi.org/10.22490/9789586516228" target="_blank" rel="noopener">https://doi.org/10.22490/9789586516228</a></li>
+<li>Fierro, B., &amp; Cañas, J. (s. f.). <i>Introducción teórica al diseño UX/UI</i> [Curso en línea]. Udemy. <a href="https://www.udemy.com/course/introduccion-al-diseno-uxui/" target="_blank" rel="noopener">https://www.udemy.com/course/introduccion-al-diseno-uxui/</a></li>
+<li>Grant, W. (2022). <i>101 UX principles: Actionable solutions for product design success</i>. Packt Publishing.</li>
+<li>Li, X., Jiang, B., Li, Z., &amp; Wu, Z. (2021). Research on the usability design of HUD interactive interface. En <i>Human-Computer Interaction. Design and User Experience Case Studies</i> (Vol. 12764, pp. 370–380). Springer International Publishing. <a href="https://doi.org/10.1007/978-3-030-78468-3_25" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-030-78468-3_25</a></li>
+<li>McDaniel, R., &amp; Telep, P. (2021). Game design tactics for teaching technical communication in online courses. <i>Journal of Technical Writing &amp; Communication, 51</i>(1), 70–92. <a href="https://doi.org/10.1177/0047281620977163" target="_blank" rel="noopener">https://doi.org/10.1177/0047281620977163</a></li>
+<li>Medynska-Gulij, B., Forrest, D., &amp; Cybulski, P. (2022). <i>Multimedia cartography</i>. MDPI. <a href="https://doi.org/10.3390/books978-3-0365-3679-8" target="_blank" rel="noopener">https://doi.org/10.3390/books978-3-0365-3679-8</a></li>
+<li>Norman, D., &amp; Euchner, J. (2016). Design for use: An interview with Don Norman. <i>Research-Technology Management, 59</i>(1), 15–20.</li>
+<li>Reina, J. (2022). <i>Pruebas de usuario</i> [Objeto virtual de información (OVI)]. Repositorio Institucional UNAD. <a href="https://repository.unad.edu.co/handle/10596/49592" target="_blank" rel="noopener">https://repository.unad.edu.co/handle/10596/49592</a></li>
+<li>Santos, D. J. (2023). <i>Futurología y diseño interactivo</i> [Objeto virtual de aprendizaje (OVA)]. Repositorio Institucional UNAD. <a href="https://repository.unad.edu.co/handle/10596/62598" target="_blank" rel="noopener">https://repository.unad.edu.co/handle/10596/62598</a></li>
+<li>Sapio, F. (2015). <i>Unity UI cookbook</i>. Packt Publishing.</li>
+<li>Saza, I. (2019a). <i>Experiencia de usuario (UX) e interfaz de usuario (IU)</i> [Objeto virtual de información (OVI)]. Repositorio Institucional UNAD. <a href="https://repository.unad.edu.co/handle/10596/28459" target="_blank" rel="noopener">https://repository.unad.edu.co/handle/10596/28459</a></li>
+<li>Saza, I. (2019b). <i>Interfaz gráfica en videojuegos</i> [Objeto virtual de información (OVI)]. Repositorio Institucional UNAD. <a href="https://repository.unad.edu.co/handle/10596/30198" target="_blank" rel="noopener">https://repository.unad.edu.co/handle/10596/30198</a></li>
+<li>Saza, I. (2019c). <i>OVA: Diseño interactivo</i>. <a href="https://repository.unad.edu.co/handle/10596/31556" target="_blank" rel="noopener">https://repository.unad.edu.co/handle/10596/31556</a></li>
+<li>Sullivan, B. (2000). Designing web usability: The practice of simplicity. <i>Technical Communication, 47</i>(3), 411.</li>
+<li>Thornsby, J. (2016). <i>Android UI design</i>. Packt Publishing.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <img src="assets/icon.webp" width="48" height="48" alt="">
+  <p><b>Guardianes del Santuario</b> · Proyecto del curso Diseño Interactivo, Ingeniería Multimedia, UNAD · 2026</p>
+  <a href="#top">Volver arriba</a>
+</footer>
+
+<!-- Visor de imágenes -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+  <button type="button" class="lb-close" aria-label="Cerrar">×</button>
+  <button type="button" class="lb-nav lb-prev" aria-label="Anterior">‹</button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button type="button" class="lb-nav lb-next" aria-label="Siguiente">›</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
